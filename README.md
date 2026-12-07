@@ -1,3 +1,4 @@
+- [confident-ai/deepeval](https://github.com/confident-ai/deepeval)
 - [LibreSpark/LibreTV](https://github.com/LibreSpark/LibreTV)
 - [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill)
 - [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design)
