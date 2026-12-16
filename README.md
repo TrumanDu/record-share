@@ -1,3 +1,4 @@
+- [IBM/mcp-context-forge](https://github.com/IBM/mcp-context-forge)
 - [RSI 时代下 Agent 架构选型与调优的思考、经验、方法论](https://mp.weixin.qq.com/s/HmZMKDMSrKCzpOJFBPQfUQ)
 - [confident-ai/deepeval](https://github.com/confident-ai/deepeval)
 - [LibreSpark/LibreTV](https://github.com/LibreSpark/LibreTV)
