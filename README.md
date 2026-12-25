@@ -1,3 +1,4 @@
+- [Yvsleyen00941/Frostline: Free snow app for Mac and Windows: snow piles up on your windows and a little red snowplow clears it.](https://github.com/Yvsleyen00941/Frostline)
 - [Agent到底如何评测？基本概念与经典方法](https://mp.weixin.qq.com/s?__biz=MzA3NjgwMTY4Mw==&mid=2456753017&idx=1&sn=c63fe432401ab8204b83780528b36db0&scene=21&poc_token=HPSkImuj08xzXkzovUqRNuLTY2rwgChB9AM-njzS)
 - [IBM/mcp-context-forge](https://github.com/IBM/mcp-context-forge)
 - [RSI 时代下 Agent 架构选型与调优的思考、经验、方法论](https://mp.weixin.qq.com/s/HmZMKDMSrKCzpOJFBPQfUQ)
