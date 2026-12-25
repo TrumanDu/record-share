@@ -1,3 +1,4 @@
+- [MMFoundation/OhMyShot: A native macOS capture tool: screenshots, recordings, annotation, pins and on-device OCR, built to cost nothing while it waits in the menu bar. Apple silicon, macOS 15+.](https://github.com/MMFoundation/OhMyShot/)
 - [bunkerity/bunkerweb](https://github.com/bunkerity/bunkerweb)
 - [corvus/docs/readme/README_zh.md at main · corvus-gateway/corvus](https://github.com/corvus-gateway/corvus/blob/main/docs/readme/README_zh.md)
 - [Yvsleyen00941/Frostline: Free snow app for Mac and Windows: snow piles up on your windows and a little red snowplow clears it.](https://github.com/Yvsleyen00941/Frostline)
