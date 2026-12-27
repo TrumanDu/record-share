@@ -1,3 +1,4 @@
+- [mattt/mdexclude](https://github.com/mattt/mdexclude)
 - [diegobruegger-prog/cablepeek](https://github.com/diegobruegger-prog/cablepeek)
 - [mattt/mdexclude](https://github.com/mattt/mdexclude)
 - [MMFoundation/OhMyShot: A native macOS capture tool: screenshots, recordings, annotation, pins and on-device OCR, built to cost nothing while it waits in the menu bar. Apple silicon, macOS 15+.](https://github.com/MMFoundation/OhMyShot/)
